@@ -28,7 +28,7 @@ apiVersion: metallb.io/v1beta1
 kind: IPAddressPool
 metadata:
   name: kind-pool
-  namespace: metallb-system
+  namespace: metallb-system 
 spec:
   addresses:
   - 172.18.0.240-172.18.0.250  # intervalo seguro fora dos IPs dos nodes
@@ -143,4 +143,4 @@ Press CTRL+C to quit
 127.0.0.1 - - [03/Oct/2025 22:14:32] "GET /favicon.ico HTTP/1.1" 404 -
 ```
 
-![](img/report.png)
+![](img/report-new.png)
