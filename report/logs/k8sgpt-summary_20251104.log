@@ -1,0 +1,253 @@
+[2025-11-04T16:49:32.521342] default/teste: Deployment default/teste has 1 replicas but 0 are available with status running
+[2025-11-04T16:49:32.521359] default/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T16:49:32.521367] ingress-nginx/ingress-nginx-controller: ConfigMap ingress-nginx-controller is not used by any pods in the namespace
+[2025-11-04T16:49:32.521373] ingress-nginx/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T16:49:32.521377] kube-node-lease/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T16:49:32.521382] kube-public/cluster-info: ConfigMap cluster-info is not used by any pods in the namespace
+[2025-11-04T16:49:32.521387] kube-public/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T16:49:32.521392] kube-system/extension-apiserver-authentication: ConfigMap extension-apiserver-authentication is not used by any pods in the namespace
+[2025-11-04T16:49:32.521396] kube-system/kube-apiserver-legacy-service-account-token-tracking: ConfigMap kube-apiserver-legacy-service-account-token-tracking is not used by any pods in the namespace
+[2025-11-04T16:49:32.521402] kube-system/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T16:49:32.521408] kube-system/kubeadm-config: ConfigMap kubeadm-config is not used by any pods in the namespace
+[2025-11-04T16:49:32.521413] kube-system/kubelet-config: ConfigMap kubelet-config is not used by any pods in the namespace
+[2025-11-04T16:49:32.521417] local-path-storage/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T16:49:32.521422] metallb-system/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T16:49:32.521426] ollama/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T16:49:32.521430] default/teste-687dc44fb8-lxzx7: failed to pull and unpack image "docker.io/library/nginxx:latest": failed to resolve reference "docker.io/library/nginxx:latest": pull access denied, repository does not exist or may require authorization: server message: insufficient_scope: authorization failed
+[2025-11-04T16:49:32.521435] ollama/ollama: Service ollama/ollama has event storageclass.storage.k8s.io "nfs-client" not found
+[2025-11-04T16:49:42.389042] default/teste: Deployment default/teste has 1 replicas but 0 are available with status running
+[2025-11-04T16:49:42.389061] default/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T16:49:42.389073] ingress-nginx/ingress-nginx-controller: ConfigMap ingress-nginx-controller is not used by any pods in the namespace
+[2025-11-04T16:49:42.389085] ingress-nginx/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T16:49:42.389094] kube-node-lease/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T16:49:42.389103] kube-public/cluster-info: ConfigMap cluster-info is not used by any pods in the namespace
+[2025-11-04T16:49:42.389113] kube-public/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T16:49:42.389122] kube-system/extension-apiserver-authentication: ConfigMap extension-apiserver-authentication is not used by any pods in the namespace
+[2025-11-04T16:49:42.389130] kube-system/kube-apiserver-legacy-service-account-token-tracking: ConfigMap kube-apiserver-legacy-service-account-token-tracking is not used by any pods in the namespace
+[2025-11-04T16:49:42.389141] kube-system/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T16:49:42.389152] kube-system/kubeadm-config: ConfigMap kubeadm-config is not used by any pods in the namespace
+[2025-11-04T16:49:42.389162] kube-system/kubelet-config: ConfigMap kubelet-config is not used by any pods in the namespace
+[2025-11-04T16:49:42.389171] local-path-storage/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T16:49:42.389179] metallb-system/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T16:49:42.389187] ollama/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T16:49:42.389196] default/teste-687dc44fb8-lxzx7: failed to pull and unpack image "docker.io/library/nginxx:latest": failed to resolve reference "docker.io/library/nginxx:latest": pull access denied, repository does not exist or may require authorization: server message: insufficient_scope: authorization failed
+[2025-11-04T16:49:42.389205] ollama/ollama: Service ollama/ollama has event storageclass.storage.k8s.io "nfs-client" not found
+[2025-11-04T16:50:51.697779] default/teste: Deployment default/teste has 1 replicas but 0 are available with status running
+[2025-11-04T16:50:51.697807] default/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T16:50:51.697824] ingress-nginx/ingress-nginx-controller: ConfigMap ingress-nginx-controller is not used by any pods in the namespace
+[2025-11-04T16:50:51.697837] ingress-nginx/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T16:50:51.697848] kube-node-lease/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T16:50:51.697859] kube-public/cluster-info: ConfigMap cluster-info is not used by any pods in the namespace
+[2025-11-04T16:50:51.697877] kube-public/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T16:50:51.697891] kube-system/extension-apiserver-authentication: ConfigMap extension-apiserver-authentication is not used by any pods in the namespace
+[2025-11-04T16:50:51.697909] kube-system/kube-apiserver-legacy-service-account-token-tracking: ConfigMap kube-apiserver-legacy-service-account-token-tracking is not used by any pods in the namespace
+[2025-11-04T16:50:51.697937] kube-system/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T16:50:51.697959] kube-system/kubeadm-config: ConfigMap kubeadm-config is not used by any pods in the namespace
+[2025-11-04T16:50:51.697982] kube-system/kubelet-config: ConfigMap kubelet-config is not used by any pods in the namespace
+[2025-11-04T16:50:51.698094] local-path-storage/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T16:50:51.698217] metallb-system/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T16:50:51.698233] ollama/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T16:50:51.698249] default/teste-687dc44fb8-lxzx7: failed to pull and unpack image "docker.io/library/nginxx:latest": failed to resolve reference "docker.io/library/nginxx:latest": pull access denied, repository does not exist or may require authorization: server message: insufficient_scope: authorization failed
+[2025-11-04T16:50:51.698266] ollama/ollama: Service ollama/ollama has event storageclass.storage.k8s.io "nfs-client" not found
+[2025-11-04T16:51:24.993913] default/teste: Deployment default/teste has 1 replicas but 0 are available with status running
+[2025-11-04T16:51:24.993927] default/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T16:51:24.993933] ingress-nginx/ingress-nginx-controller: ConfigMap ingress-nginx-controller is not used by any pods in the namespace
+[2025-11-04T16:51:24.993937] ingress-nginx/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T16:51:24.993941] kube-node-lease/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T16:51:24.993944] kube-public/cluster-info: ConfigMap cluster-info is not used by any pods in the namespace
+[2025-11-04T16:51:24.993948] kube-public/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T16:51:24.993952] kube-system/extension-apiserver-authentication: ConfigMap extension-apiserver-authentication is not used by any pods in the namespace
+[2025-11-04T16:51:24.993955] kube-system/kube-apiserver-legacy-service-account-token-tracking: ConfigMap kube-apiserver-legacy-service-account-token-tracking is not used by any pods in the namespace
+[2025-11-04T16:51:24.993959] kube-system/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T16:51:24.993965] kube-system/kubeadm-config: ConfigMap kubeadm-config is not used by any pods in the namespace
+[2025-11-04T16:51:24.993969] kube-system/kubelet-config: ConfigMap kubelet-config is not used by any pods in the namespace
+[2025-11-04T16:51:24.993972] local-path-storage/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T16:51:24.993976] metallb-system/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T16:51:24.993979] ollama/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T16:51:24.993983] default/teste-687dc44fb8-lxzx7: Back-off pulling image "nginxx": ErrImagePull: failed to pull and unpack image "docker.io/library/nginxx:latest": failed to resolve reference "docker.io/library/nginxx:latest": pull access denied, repository does not exist or may require authorization: server message: insufficient_scope: authorization failed
+[2025-11-04T16:51:24.993987] ollama/ollama: Service ollama/ollama has event storageclass.storage.k8s.io "nfs-client" not found
+[2025-11-04T16:54:17.724553] default/teste: Deployment default/teste has 1 replicas but 0 are available with status running
+[2025-11-04T16:54:17.724580] default/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T16:54:17.724596] ingress-nginx/ingress-nginx-controller: ConfigMap ingress-nginx-controller is not used by any pods in the namespace
+[2025-11-04T16:54:17.724608] ingress-nginx/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T16:54:17.724618] kube-node-lease/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T16:54:17.724628] kube-public/cluster-info: ConfigMap cluster-info is not used by any pods in the namespace
+[2025-11-04T16:54:17.724640] kube-public/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T16:54:17.724650] kube-system/extension-apiserver-authentication: ConfigMap extension-apiserver-authentication is not used by any pods in the namespace
+[2025-11-04T16:54:17.724660] kube-system/kube-apiserver-legacy-service-account-token-tracking: ConfigMap kube-apiserver-legacy-service-account-token-tracking is not used by any pods in the namespace
+[2025-11-04T16:54:17.724671] kube-system/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T16:54:17.724685] kube-system/kubeadm-config: ConfigMap kubeadm-config is not used by any pods in the namespace
+[2025-11-04T16:54:17.724696] kube-system/kubelet-config: ConfigMap kubelet-config is not used by any pods in the namespace
+[2025-11-04T16:54:17.724706] local-path-storage/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T16:54:17.724716] metallb-system/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T16:54:17.724725] ollama/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T16:54:17.724737] default/teste-687dc44fb8-lxzx7: Back-off pulling image "nginxx": ErrImagePull: failed to pull and unpack image "docker.io/library/nginxx:latest": failed to resolve reference "docker.io/library/nginxx:latest": pull access denied, repository does not exist or may require authorization: server message: insufficient_scope: authorization failed
+[2025-11-04T16:54:17.724748] ollama/ollama: Service ollama/ollama has event storageclass.storage.k8s.io "nfs-client" not found
+[2025-11-04T16:56:24.640879] default/teste: Deployment default/teste has 1 replicas but 0 are available with status running
+[2025-11-04T16:56:24.640916] default/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T16:56:24.640932] ingress-nginx/ingress-nginx-controller: ConfigMap ingress-nginx-controller is not used by any pods in the namespace
+[2025-11-04T16:56:24.640945] ingress-nginx/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T16:56:24.640955] kube-node-lease/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T16:56:24.640965] kube-public/cluster-info: ConfigMap cluster-info is not used by any pods in the namespace
+[2025-11-04T16:56:24.640976] kube-public/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T16:56:24.640986] kube-system/extension-apiserver-authentication: ConfigMap extension-apiserver-authentication is not used by any pods in the namespace
+[2025-11-04T16:56:24.640996] kube-system/kube-apiserver-legacy-service-account-token-tracking: ConfigMap kube-apiserver-legacy-service-account-token-tracking is not used by any pods in the namespace
+[2025-11-04T16:56:24.641008] kube-system/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T16:56:24.641026] kube-system/kubeadm-config: ConfigMap kubeadm-config is not used by any pods in the namespace
+[2025-11-04T16:56:24.641043] kube-system/kubelet-config: ConfigMap kubelet-config is not used by any pods in the namespace
+[2025-11-04T16:56:24.641059] local-path-storage/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T16:56:24.641074] metallb-system/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T16:56:24.641090] ollama/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T16:56:24.641109] default/teste-687dc44fb8-lxzx7: Back-off pulling image "nginxx": ErrImagePull: failed to pull and unpack image "docker.io/library/nginxx:latest": failed to resolve reference "docker.io/library/nginxx:latest": pull access denied, repository does not exist or may require authorization: server message: insufficient_scope: authorization failed
+[2025-11-04T16:56:24.641126] ollama/ollama: Service ollama/ollama has event storageclass.storage.k8s.io "nfs-client" not found
+[2025-11-04T16:58:32.685387] default/teste: Deployment default/teste has 1 replicas but 0 are available with status running
+[2025-11-04T16:58:32.685416] default/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T16:58:32.685432] ingress-nginx/ingress-nginx-controller: ConfigMap ingress-nginx-controller is not used by any pods in the namespace
+[2025-11-04T16:58:32.685445] ingress-nginx/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T16:58:32.685456] kube-node-lease/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T16:58:32.685466] kube-public/cluster-info: ConfigMap cluster-info is not used by any pods in the namespace
+[2025-11-04T16:58:32.685478] kube-public/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T16:58:32.685488] kube-system/extension-apiserver-authentication: ConfigMap extension-apiserver-authentication is not used by any pods in the namespace
+[2025-11-04T16:58:32.685499] kube-system/kube-apiserver-legacy-service-account-token-tracking: ConfigMap kube-apiserver-legacy-service-account-token-tracking is not used by any pods in the namespace
+[2025-11-04T16:58:32.685511] kube-system/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T16:58:32.685525] kube-system/kubeadm-config: ConfigMap kubeadm-config is not used by any pods in the namespace
+[2025-11-04T16:58:32.685536] kube-system/kubelet-config: ConfigMap kubelet-config is not used by any pods in the namespace
+[2025-11-04T16:58:32.685547] local-path-storage/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T16:58:32.685557] metallb-system/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T16:58:32.685567] ollama/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T16:58:32.685578] default/teste-687dc44fb8-lxzx7: failed to pull and unpack image "docker.io/library/nginxx:latest": failed to resolve reference "docker.io/library/nginxx:latest": pull access denied, repository does not exist or may require authorization: server message: insufficient_scope: authorization failed
+[2025-11-04T16:58:32.685588] ollama/ollama: Service ollama/ollama has event storageclass.storage.k8s.io "nfs-client" not found
+[2025-11-04T16:58:51.632961] default/teste: Deployment default/teste has 1 replicas but 0 are available with status running
+[2025-11-04T16:58:51.632973] default/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T16:58:51.632979] ingress-nginx/ingress-nginx-controller: ConfigMap ingress-nginx-controller is not used by any pods in the namespace
+[2025-11-04T16:58:51.632984] ingress-nginx/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T16:58:51.632988] kube-node-lease/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T16:58:51.632992] kube-public/cluster-info: ConfigMap cluster-info is not used by any pods in the namespace
+[2025-11-04T16:58:51.632997] kube-public/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T16:58:51.633000] kube-system/extension-apiserver-authentication: ConfigMap extension-apiserver-authentication is not used by any pods in the namespace
+[2025-11-04T16:58:51.633004] kube-system/kube-apiserver-legacy-service-account-token-tracking: ConfigMap kube-apiserver-legacy-service-account-token-tracking is not used by any pods in the namespace
+[2025-11-04T16:58:51.633009] kube-system/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T16:58:51.633014] kube-system/kubeadm-config: ConfigMap kubeadm-config is not used by any pods in the namespace
+[2025-11-04T16:58:51.633019] kube-system/kubelet-config: ConfigMap kubelet-config is not used by any pods in the namespace
+[2025-11-04T16:58:51.633023] local-path-storage/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T16:58:51.633026] metallb-system/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T16:58:51.633031] ollama/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T16:58:51.633037] default/teste-687dc44fb8-lxzx7: Back-off pulling image "nginxx": ErrImagePull: failed to pull and unpack image "docker.io/library/nginxx:latest": failed to resolve reference "docker.io/library/nginxx:latest": pull access denied, repository does not exist or may require authorization: server message: insufficient_scope: authorization failed
+[2025-11-04T16:58:51.633042] ollama/ollama: Service ollama/ollama has event storageclass.storage.k8s.io "nfs-client" not found
+[2025-11-04T16:59:38.198234] default/teste: Deployment default/teste has 1 replicas but 0 are available with status running
+[2025-11-04T16:59:38.198259] default/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T16:59:38.198273] ingress-nginx/ingress-nginx-controller: ConfigMap ingress-nginx-controller is not used by any pods in the namespace
+[2025-11-04T16:59:38.198285] ingress-nginx/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T16:59:38.198294] kube-node-lease/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T16:59:38.198304] kube-public/cluster-info: ConfigMap cluster-info is not used by any pods in the namespace
+[2025-11-04T16:59:38.198314] kube-public/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T16:59:38.198323] kube-system/extension-apiserver-authentication: ConfigMap extension-apiserver-authentication is not used by any pods in the namespace
+[2025-11-04T16:59:38.198333] kube-system/kube-apiserver-legacy-service-account-token-tracking: ConfigMap kube-apiserver-legacy-service-account-token-tracking is not used by any pods in the namespace
+[2025-11-04T16:59:38.198344] kube-system/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T16:59:38.198357] kube-system/kubeadm-config: ConfigMap kubeadm-config is not used by any pods in the namespace
+[2025-11-04T16:59:38.198367] kube-system/kubelet-config: ConfigMap kubelet-config is not used by any pods in the namespace
+[2025-11-04T16:59:38.198377] local-path-storage/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T16:59:38.198386] metallb-system/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T16:59:38.198395] ollama/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T16:59:38.198406] default/teste-687dc44fb8-lxzx7: Back-off pulling image "nginxx": ErrImagePull: failed to pull and unpack image "docker.io/library/nginxx:latest": failed to resolve reference "docker.io/library/nginxx:latest": pull access denied, repository does not exist or may require authorization: server message: insufficient_scope: authorization failed
+[2025-11-04T16:59:38.198417] ollama/ollama: Service ollama/ollama has event storageclass.storage.k8s.io "nfs-client" not found
+[2025-11-04T17:01:40.681926] default/teste: Deployment default/teste has 1 replicas but 0 are available with status running
+[2025-11-04T17:01:40.681970] default/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T17:01:40.682000] ingress-nginx/ingress-nginx-controller: ConfigMap ingress-nginx-controller is not used by any pods in the namespace
+[2025-11-04T17:01:40.682026] ingress-nginx/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T17:01:40.682049] kube-node-lease/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T17:01:40.682070] kube-public/cluster-info: ConfigMap cluster-info is not used by any pods in the namespace
+[2025-11-04T17:01:40.682094] kube-public/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T17:01:40.682115] kube-system/extension-apiserver-authentication: ConfigMap extension-apiserver-authentication is not used by any pods in the namespace
+[2025-11-04T17:01:40.682136] kube-system/kube-apiserver-legacy-service-account-token-tracking: ConfigMap kube-apiserver-legacy-service-account-token-tracking is not used by any pods in the namespace
+[2025-11-04T17:01:40.682160] kube-system/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T17:01:40.682187] kube-system/kubeadm-config: ConfigMap kubeadm-config is not used by any pods in the namespace
+[2025-11-04T17:01:40.682213] kube-system/kubelet-config: ConfigMap kubelet-config is not used by any pods in the namespace
+[2025-11-04T17:01:40.682234] local-path-storage/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T17:01:40.682259] metallb-system/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T17:01:40.682281] ollama/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T17:01:40.682304] default/teste-687dc44fb8-lxzx7: Back-off pulling image "nginxx": ErrImagePull: failed to pull and unpack image "docker.io/library/nginxx:latest": failed to resolve reference "docker.io/library/nginxx:latest": pull access denied, repository does not exist or may require authorization: server message: insufficient_scope: authorization failed
+[2025-11-04T17:01:40.682328] ollama/ollama: Service ollama/ollama has event storageclass.storage.k8s.io "nfs-client" not found
+[2025-11-04T17:15:27.845967] default/teste: Deployment default/teste has 1 replicas but 0 are available with status running
+[2025-11-04T17:15:27.845980] default/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T17:15:27.845987] ingress-nginx/ingress-nginx-controller: ConfigMap ingress-nginx-controller is not used by any pods in the namespace
+[2025-11-04T17:15:27.845992] ingress-nginx/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T17:15:27.845996] kube-node-lease/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T17:15:27.846001] kube-public/cluster-info: ConfigMap cluster-info is not used by any pods in the namespace
+[2025-11-04T17:15:27.846005] kube-public/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T17:15:27.846009] kube-system/extension-apiserver-authentication: ConfigMap extension-apiserver-authentication is not used by any pods in the namespace
+[2025-11-04T17:15:27.846013] kube-system/kube-apiserver-legacy-service-account-token-tracking: ConfigMap kube-apiserver-legacy-service-account-token-tracking is not used by any pods in the namespace
+[2025-11-04T17:15:27.846018] kube-system/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T17:15:27.846024] kube-system/kubeadm-config: ConfigMap kubeadm-config is not used by any pods in the namespace
+[2025-11-04T17:15:27.846029] kube-system/kubelet-config: ConfigMap kubelet-config is not used by any pods in the namespace
+[2025-11-04T17:15:27.846033] local-path-storage/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T17:15:27.846037] metallb-system/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T17:15:27.846041] ollama/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T17:15:27.846046] default/teste-687dc44fb8-lxzx7: Back-off pulling image "nginxx": ErrImagePull: failed to pull and unpack image "docker.io/library/nginxx:latest": failed to resolve reference "docker.io/library/nginxx:latest": pull access denied, repository does not exist or may require authorization: server message: insufficient_scope: authorization failed
+[2025-11-04T17:15:27.846050] ollama/ollama: Service ollama/ollama has event storageclass.storage.k8s.io "nfs-client" not found
+[2025-11-04T17:18:58.156668] default/teste: Deployment default/teste has 1 replicas but 0 are available with status running
+[2025-11-04T17:18:58.156697] default/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T17:18:58.156715] ingress-nginx/ingress-nginx-controller: ConfigMap ingress-nginx-controller is not used by any pods in the namespace
+[2025-11-04T17:18:58.156729] ingress-nginx/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T17:18:58.156739] kube-node-lease/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T17:18:58.156750] kube-public/cluster-info: ConfigMap cluster-info is not used by any pods in the namespace
+[2025-11-04T17:18:58.156762] kube-public/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T17:18:58.156773] kube-system/extension-apiserver-authentication: ConfigMap extension-apiserver-authentication is not used by any pods in the namespace
+[2025-11-04T17:18:58.156784] kube-system/kube-apiserver-legacy-service-account-token-tracking: ConfigMap kube-apiserver-legacy-service-account-token-tracking is not used by any pods in the namespace
+[2025-11-04T17:18:58.156796] kube-system/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T17:18:58.156810] kube-system/kubeadm-config: ConfigMap kubeadm-config is not used by any pods in the namespace
+[2025-11-04T17:18:58.156822] kube-system/kubelet-config: ConfigMap kubelet-config is not used by any pods in the namespace
+[2025-11-04T17:18:58.156834] local-path-storage/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T17:18:58.156844] metallb-system/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T17:18:58.156855] ollama/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T17:18:58.156867] default/teste-687dc44fb8-lxzx7: Back-off pulling image "nginxx": ErrImagePull: failed to pull and unpack image "docker.io/library/nginxx:latest": failed to resolve reference "docker.io/library/nginxx:latest": pull access denied, repository does not exist or may require authorization: server message: insufficient_scope: authorization failed
+[2025-11-04T17:18:58.156879] ollama/ollama: Service ollama/ollama has event storageclass.storage.k8s.io "nfs-client" not found
+[2025-11-04T17:22:31.609884] default/teste: Deployment default/teste has 1 replicas but 0 are available with status running
+[2025-11-04T17:22:31.609914] default/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T17:22:31.609932] ingress-nginx/ingress-nginx-controller: ConfigMap ingress-nginx-controller is not used by any pods in the namespace
+[2025-11-04T17:22:31.609947] ingress-nginx/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T17:22:31.609959] kube-node-lease/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T17:22:31.609971] kube-public/cluster-info: ConfigMap cluster-info is not used by any pods in the namespace
+[2025-11-04T17:22:31.609984] kube-public/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T17:22:31.609995] kube-system/extension-apiserver-authentication: ConfigMap extension-apiserver-authentication is not used by any pods in the namespace
+[2025-11-04T17:22:31.610007] kube-system/kube-apiserver-legacy-service-account-token-tracking: ConfigMap kube-apiserver-legacy-service-account-token-tracking is not used by any pods in the namespace
+[2025-11-04T17:22:31.610020] kube-system/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T17:22:31.610035] kube-system/kubeadm-config: ConfigMap kubeadm-config is not used by any pods in the namespace
+[2025-11-04T17:22:31.610048] kube-system/kubelet-config: ConfigMap kubelet-config is not used by any pods in the namespace
+[2025-11-04T17:22:31.610060] local-path-storage/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T17:22:31.610071] metallb-system/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T17:22:31.610082] ollama/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T17:22:31.610095] default/teste-687dc44fb8-lxzx7: Back-off pulling image "nginxx": ErrImagePull: failed to pull and unpack image "docker.io/library/nginxx:latest": failed to resolve reference "docker.io/library/nginxx:latest": pull access denied, repository does not exist or may require authorization: server message: insufficient_scope: authorization failed
+[2025-11-04T17:22:31.610108] ollama/ollama: Service ollama/ollama has event storageclass.storage.k8s.io "nfs-client" not found
+[2025-11-04T20:24:36.066294] default/teste: Deployment default/teste has 1 replicas but 0 are available with status running
+[2025-11-04T20:24:36.066342] default/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T20:24:36.066379] ingress-nginx/ingress-nginx-controller: ConfigMap ingress-nginx-controller is not used by any pods in the namespace
+[2025-11-04T20:24:36.066412] ingress-nginx/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T20:24:36.066440] kube-node-lease/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T20:24:36.066467] kube-public/cluster-info: ConfigMap cluster-info is not used by any pods in the namespace
+[2025-11-04T20:24:36.066496] kube-public/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T20:24:36.066521] kube-system/extension-apiserver-authentication: ConfigMap extension-apiserver-authentication is not used by any pods in the namespace
+[2025-11-04T20:24:36.066548] kube-system/kube-apiserver-legacy-service-account-token-tracking: ConfigMap kube-apiserver-legacy-service-account-token-tracking is not used by any pods in the namespace
+[2025-11-04T20:24:36.066578] kube-system/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T20:24:36.066613] kube-system/kubeadm-config: ConfigMap kubeadm-config is not used by any pods in the namespace
+[2025-11-04T20:24:36.066642] kube-system/kubelet-config: ConfigMap kubelet-config is not used by any pods in the namespace
+[2025-11-04T20:24:36.066668] local-path-storage/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T20:24:36.066693] metallb-system/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T20:24:36.066719] ollama/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T20:24:36.066749] default/teste-687dc44fb8-lxzx7: Back-off pulling image "nginxx": ErrImagePull: failed to pull and unpack image "docker.io/library/nginxx:latest": failed to resolve reference "docker.io/library/nginxx:latest": pull access denied, repository does not exist or may require authorization: server message: insufficient_scope: authorization failed
+[2025-11-04T20:24:41.842136] default/teste: Deployment default/teste has 1 replicas but 0 are available with status running
+[2025-11-04T20:24:41.842162] default/teste-687dc44fb8-lxzx7: Back-off pulling image "nginxx": ErrImagePull: failed to pull and unpack image "docker.io/library/nginxx:latest": failed to resolve reference "docker.io/library/nginxx:latest": pull access denied, repository does not exist or may require authorization: server message: insufficient_scope: authorization failed
+[2025-11-04T20:24:41.842180] default/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T20:24:41.842195] ingress-nginx/ingress-nginx-controller: ConfigMap ingress-nginx-controller is not used by any pods in the namespace
+[2025-11-04T20:24:41.842206] ingress-nginx/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T20:24:41.842216] kube-node-lease/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T20:24:41.842227] kube-public/cluster-info: ConfigMap cluster-info is not used by any pods in the namespace
+[2025-11-04T20:24:41.842237] kube-public/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T20:24:41.842249] kube-system/extension-apiserver-authentication: ConfigMap extension-apiserver-authentication is not used by any pods in the namespace
+[2025-11-04T20:24:41.842262] kube-system/kube-apiserver-legacy-service-account-token-tracking: ConfigMap kube-apiserver-legacy-service-account-token-tracking is not used by any pods in the namespace
+[2025-11-04T20:24:41.842276] kube-system/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T20:24:41.842290] kube-system/kubeadm-config: ConfigMap kubeadm-config is not used by any pods in the namespace
+[2025-11-04T20:24:41.842303] kube-system/kubelet-config: ConfigMap kubelet-config is not used by any pods in the namespace
+[2025-11-04T20:24:41.842314] local-path-storage/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T20:24:41.842324] metallb-system/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
+[2025-11-04T20:24:41.842333] ollama/kube-root-ca.crt: ConfigMap kube-root-ca.crt is not used by any pods in the namespace
